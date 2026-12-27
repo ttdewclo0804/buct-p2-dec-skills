@@ -1,0 +1,18 @@
+# 样式表模板（配色/字体/图标/线宽），系列图共用、可复用。
+style:
+  palette:            # 语义色板：同一语义在系列图中用同一颜色
+    primary: "#1F6FB2"
+    secondary: "#E08A00"
+    accent: "#7A4D91"
+    neutral: "#4A4A4A"
+    background: "#FFFFFF"
+  fonts:
+    family: "Arial"   # 系统可用无衬线字体
+    label: { size: 9, weight: "bold" }
+    caption: { size: 8, weight: "normal" }
+  stroke:
+    width: 1.2
+    arrow: "filled"   # filled|open
+  icon:
+    style: "line"     # line|filled
+    size: 16
