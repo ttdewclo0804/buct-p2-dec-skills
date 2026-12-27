@@ -1,0 +1,11 @@
+# 素材对应关系模板（对象 → 素材），系列图共用、可复用。
+# object_id 与图模板对象一一对应；count 按案例要求；source 指向输入材料位置。
+# color_token / font_token 引用 style_config.yaml 中同名的 palette / fonts 键。
+assets:
+  - object_id: obj_01
+    scientific_label: "<对象科学名称>"
+    icon: "<素材图标文件路径或内联 SVG 片段>"
+    color_token: "primary"
+    font_token: "label"
+    count: 1
+    source: "<输入材料位置>"
